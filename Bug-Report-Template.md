@@ -1,4 +1,4 @@
-### Bug reports are really important for the growth and production of VoiceTuber, if you find a bug please leave it in the issue section of the GitHub! We've included a bug report template for everyone's convenience.
+Bug reports are really important for the growth and production of VoiceTuber, if you find a bug please leave it in the issue section of the GitHub! We've included a bug report template for everyone's convenience.
 
 ***
 
